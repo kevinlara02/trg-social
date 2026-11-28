@@ -15,7 +15,7 @@ export function Layout() {
     <div className="min-h-screen bg-zinc-950">
       <Sidebar />
       <div className="md:pl-60">
-        <main className="pt-14 md:pt-0 min-h-screen">
+        <main className="pt-[calc(3.5rem+env(safe-area-inset-top,0px))] md:pt-0 min-h-screen">
           <Suspense fallback={<PageLoading />}>
             <Outlet />
           </Suspense>

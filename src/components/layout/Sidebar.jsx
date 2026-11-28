@@ -115,8 +115,9 @@ export function Sidebar() {
         <SidebarContent />
       </div>
 
-      {/* Mobile top bar */}
-      <div className="md:hidden fixed top-0 left-0 right-0 z-40 bg-[#0c0c0e] border-b border-zinc-800 flex items-center justify-between px-4 h-14">
+      {/* Mobile top bar. Solid zinc-950, the same color as the document background, so the iPhone has nothing to fade toward
+          under the clock (installed app, black-translucent). It pads itself by the safe area and grows by that amount. */}
+      <div className="md:hidden fixed top-0 left-0 right-0 z-40 bg-zinc-950 border-b border-zinc-800 flex items-center justify-between px-4 pt-[env(safe-area-inset-top,0px)] h-[calc(3.5rem+env(safe-area-inset-top,0px))]">
         <div className="flex items-center gap-2">
           <span className="font-bold text-zinc-50 text-sm">TRG</span>
         </div>
@@ -132,8 +133,8 @@ export function Sidebar() {
       {mobileOpen && (
         <div className="md:hidden fixed inset-0 z-50 flex">
           <div className="absolute inset-0 bg-black/60" onClick={close} />
-          <div className="relative w-72 bg-[#0c0c0e] h-full shadow-xl border-r border-zinc-800">
-            <button onClick={close} className="absolute top-4 right-4 p-2 rounded-lg hover:bg-zinc-900 text-zinc-400">
+          <div className="relative w-72 bg-[#0c0c0e] h-full shadow-xl border-r border-zinc-800 pt-[env(safe-area-inset-top,0px)]">
+            <button onClick={close} className="absolute top-[calc(1rem+env(safe-area-inset-top,0px))] right-4 p-2 rounded-lg hover:bg-zinc-900 text-zinc-400">
               <X className="w-5 h-5" />
             </button>
             <SidebarContent />
