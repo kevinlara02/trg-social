@@ -1,15 +1,10 @@
+# RETIRED 2026-12-08. TRG Social lives inside TRG OS now
+# (www.trg.center/dashboard/global/digital). Kevin: "no quiero que nada exista
+# sino en mi sistema: trg.center". This site only forwards there; the old code
+# stays in the repo, nothing was deleted.
 [build]
-  command = "npm run build"
-  publish = "dist"
+  command = "echo 'retired: forwards to www.trg.center'"
+  publish = "retired"
 
 [functions]
-  directory = "netlify/functions"
-  node_bundler = "esbuild"
-
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
-
-[build.environment]
-  NODE_VERSION = "20"
+  directory = "retired/no-functions"
