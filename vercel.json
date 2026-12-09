@@ -5,6 +5,15 @@
   "buildCommand": "echo retired",
   "outputDirectory": "retired",
   "redirects": [
-    { "source": "/:path*", "destination": "https://www.trg.center/dashboard/global/digital", "permanent": true }
+    {
+      "source": "/",
+      "destination": "https://www.trg.center/dashboard/global/digital",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "destination": "https://www.trg.center/dashboard/global/digital",
+      "permanent": true
+    }
   ]
 }
